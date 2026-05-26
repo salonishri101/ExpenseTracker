@@ -36,7 +36,9 @@ function createExpenseList(expenseName, expenseAmount){
     total.textContent=newTotal.toFixed(2);
     li.style.textAlign='center';
 
-
+li.style.whiteSpace = "nowrap";
+li.style.width = "fit-content";
+expenseList.style.overflowX = "auto";
     
 let deleteBtn=document.createElement('button');
 deleteBtn.textContent='Delete';
